@@ -150,5 +150,9 @@
         ]
       }
     ]
-  }
+  },
+  "template": "classic",
+  "favicon": "https://blob-cdn.documentation.ai/org-bf0b5229-36ec-4aa5-a8bd-e68f821e5e2f/doc-92ea6ab1-62d0-420f-a705-50e62e496ad9/1771637959525-wfbdl7xfoi-OrderMonitor.png?q=85&fm=auto&auto=compress%2Cformat",
+  "logo-light": "https://blob-cdn.documentation.ai/org-bf0b5229-36ec-4aa5-a8bd-e68f821e5e2f/doc-92ea6ab1-62d0-420f-a705-50e62e496ad9/1771637959525-wfbdl7xfoi-OrderMonitor.png?q=85&fm=auto&auto=compress%2Cformat",
+  "logo-dark": "https://blob-cdn.documentation.ai/org-bf0b5229-36ec-4aa5-a8bd-e68f821e5e2f/doc-92ea6ab1-62d0-420f-a705-50e62e496ad9/1771637959525-wfbdl7xfoi-OrderMonitor.png?q=85&fm=auto&auto=compress%2Cformat"
 }
